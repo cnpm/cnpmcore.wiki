@@ -1,5 +1,21 @@
-## Performance reports
+## Performance
+
+### reports
 
 - [v4.14.0](https://github.com/cnpm/cnpmcore/blob/profiler-20251207/benchmark/profiler-20251207/FINAL-ANALYSIS-REPORT.md), cpuprofile came from https://r.cnpmjs.org/
 - [v4.12.0](https://github.com/cnpm/cnpmcore/blob/profiler-20251208-4.12.0/benchmark/profiler-4.12.0/REPORT.md), cpuprofile came from https://registry.npmmirror.com/
   - action: https://github.com/cyjake/leoric/issues/444
+
+### Claude Code Prompts
+
+```md
+1. Try to analyze the cpuprofile files under ~/Downloads/cnpmcore/4.12.0 
+2. My project code is in ~/git/github.com/cnpm/cnpmcore, please help me analyze it
+3. Save the analysis scripts that may be used and the final report to ~/git/github.com/cnpm/cnpmcore/benchmark/profiler-4.12.0 directory
+```
+
+More details, like "Application Code → Bone Hotspot Call Relationship Diagram"
+
+```md
+Can we find a call relationship diagram between the application layer code and the Bone hotspot code?
+```
