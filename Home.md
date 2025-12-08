@@ -11,7 +11,7 @@
 ```md
 1. Try to analyze the cpuprofile files under ~/Downloads/cnpmcore/4.12.0 
 2. My project code is in ~/git/github.com/cnpm/cnpmcore, please help me analyze it
-3. Save the analysis scripts that may be used and the final report to ~/git/github.com/cnpm/cnpmcore/benchmark/profiler-4.12.0 directory
+3. Save the analysis scripts that may be used and the final report to ~/cnpmcore/benchmark/profiler-4.12.0 directory
 ```
 
 More details, like "Application Code → Bone Hotspot Call Relationship Diagram"
