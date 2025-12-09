@@ -9,6 +9,8 @@
 
 ### Claude Code Prompts
 
+> share by [@elrrrrrrr](https://github.com/elrrrrrrr)
+
 ```md
 1. Try to analyze the cpuprofile files under ~/Downloads/cnpmcore/4.14.0 
 2. My project code is in ~/git/github.com/cnpm/cnpmcore, please help me analyze it
