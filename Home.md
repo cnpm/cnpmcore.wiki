@@ -9,7 +9,7 @@
 
 ### Claude Code Prompts
 
-> shared by [@elrrrrrrr](https://github.com/elrrrrrrr)
+> shared by [@elrrrrrrr](https://github.com/elrrrrrrr) https://github.com/cnpm/cnpmcore/issues/900
 
 ```md
 1. Try to analyze the cpuprofile files under ~/Downloads/cnpmcore/4.14.0 
