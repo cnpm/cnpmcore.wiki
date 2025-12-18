@@ -13,10 +13,12 @@
 > shared by [@elrrrrrrr](https://github.com/elrrrrrrr) https://github.com/cnpm/cnpmcore/issues/900
 
 ```md
-1. Try to analyze the cpuprofile files under ~/Downloads/cnpmcore/4.16.0
+1. Try to analyze the cpuprofile files under ~/Downloads/cnpmcore/4.16.2
 2. My project code is in ~/git/github.com/cnpm/cnpmcore, please help me analyze it
 3. Including the call relationship diagram between the hotspot code
-4. Save the analysis scripts that may be used and the final report to ~/git/github.com/cnpm/cnpmcore/benchmark/profiler-4.16.0 directory
+4. Save the analysis scripts that may be used and the final report to ~/git/github.com/cnpm/cnpmcore/benchmark/profiler-4.16.2 directory
+
+Create a plan to achieve this with your ultrathink.
 ```
 
 More details, like "Application Code → Bone Hotspot Call Relationship Diagram"
