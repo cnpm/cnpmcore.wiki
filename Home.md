@@ -2,6 +2,7 @@
 
 ### reports
 
+- [v4.18.0](https://github.com/cnpm/cnpmcore/blob/profiler-4.18.0/benchmark/profiler-4.18.0/FINAL_REPORT.md), cpuprofile came from https://registry.npmmirror.com/
 - [v4.16.2](https://github.com/cnpm/cnpmcore/blob/profiler-20251218-4.16.2/benchmark/profiler-4.16.2/REPORT.md), cpuprofile came from https://r.cnpmjs.org/
 - [v4.16.0](https://github.com/cnpm/cnpmcore/blob/profiler-20251213-4.16.0/benchmark/profiler-4.16.0/REPORT.md), cpuprofile came from https://r.cnpmjs.org/
 - [v4.14.0](https://github.com/cnpm/cnpmcore/blob/profiler-20251209-4.14.0/benchmark/profiler-4.14.0/ANALYSIS-REPORT.md), cpuprofile came from https://registry.npmmirror.com/
