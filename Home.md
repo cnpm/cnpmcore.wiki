@@ -30,3 +30,14 @@ More details, like "Application Code → Bone Hotspot Call Relationship Diagram"
 Can we find a call relationship diagram between the application layer code and the Bone hotspot code?
 Can we find a call relationship diagram between the hotspot code?
 ```
+
+## Admin
+
+- Emergency delete specified package version
+
+```bash
+curl -X DELETE -v "https://{registry}/{package}/-/{package}-{version}.tgz/-rev/undefined" -H "Authorization: Bearer {token}" -H "npm-command: unpublish" -H 'user-agent: npm/10.0.0'
+
+// should be json response
+{"ok":true}
+```
