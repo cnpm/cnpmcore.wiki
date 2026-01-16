@@ -44,12 +44,3 @@ curl -X DELETE -v "https://{registry}/{package}/-/{package}-{version}.tgz/-rev/u
 // should be json response
 {"ok":true}
 ```
-
-example for registry.npmmirror.com
-
-```bash
-curl -X DELETE -v "https://registry.npmmirror.com/{package}/-/{package}-{version}.tgz/-rev/undefined" \
-  -H "Authorization: Bearer {token}" \
-  -H "npm-command: unpublish" \
-  -H "user-agent: npm/10.0.0"
-```
