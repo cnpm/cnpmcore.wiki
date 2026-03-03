@@ -44,3 +44,13 @@ curl -X DELETE -v "https://{registry}/{package}/-/{package}-{version}.tgz/-rev/u
 // should be json response
 {"ok":true}
 ```
+
+- Force sync a package (admin token required)
+
+```bash
+curl -X PUT -v \
+  'https://registry.npmmirror.com/-/package/lodash/syncs' \
+  -H 'authorization: Bearer <admin-token>' \
+  -H 'content-type: application/json' \
+  -d '{"force": true}'
+```
